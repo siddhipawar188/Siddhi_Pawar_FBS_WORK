@@ -1,0 +1,151 @@
+Employee_ID,Employee_Name,Department,Gender,City,Employment_Type,Education,Age,Monthly_Salary,Years_Experience,Monthly_Sales,Performance_Rating
+1001,Aarav Sharma,Sales,Male,Pune,Full-Time,Graduate,27,61622.16,13.6,167312.54,2.2
+1002,Vivaan Deshmukh,Marketing,Male,Nashik,Part-Time,Diploma,40,79302.3,6.5,273216.85,4.1
+1003,Aditya Jadhav,IT,Male,Satara,Contract,Post Graduate,49,74952.58,5.3,361800.66,3.6
+1004,Arjun Verma,Customer Service,Male,Aurangabad,Full-Time,Graduate,35,48113.2,9.7,206751.47,4.2
+1005,Rahul Shinde,Warehouse,Male,Delhi,Part-Time,Diploma,31,24392.48,10.0,471491.67,4.7
+1006,Rohan Sharma,Finance,Male,Pune,Contract,Post Graduate,28,42844.82,13.0,67633.85,3.8
+1007,Karan Deshmukh,HR,Male,Nashik,Full-Time,Graduate,49,62812.36,3.5,238075.71,4.2
+1008,Vikram Jadhav,Operations,Male,Unknown,Part-Time,Diploma,41,62616.8,7.5,485411.25,4.3
+1009,Siddharth Verma,Sales,Male,Aurangabad,Contract,Post Graduate,27,57616.95,8.6,296587.35,3.1
+1010,Akash Shinde,Marketing,Male,Delhi,Full-Time,Graduate,46,36406.36,11.5,240561.92,2.7
+1011,Neha Sharma,IT,Female,Pune,Part-Time,Diploma,39,55603.31,0.7,305834.13,2.6
+1012,Priya Deshmukh,Customer Service,Female,Nashik,Contract,Post Graduate,43,43656.1,14.9,309166.06,2.8
+1013,Ananya Jadhav,Warehouse,Female,Satara,Full-Time,Graduate,31,52049.32,7.0,379241.49,2.8
+1014,Sneha Verma,Finance,Female,Aurangabad,Part-Time,Diploma,31,74877.23,4.2,107460.38,2.6
+1015,Pooja Shinde,HR,Female,Delhi,Contract,Post Graduate,44,66355.88,13.3,162507.4,4.6
+1016,Isha Sharma,Operations,Female,Pune,Full-Time,Graduate,41,33810.99,11.2,311244.81,4.3
+1017,Kavya Deshmukh,Sales,Female,Nashik,Part-Time,Diploma,24,35156.58,14.3,440202.47,2.1
+1018,Riya Jadhav,Marketing,Female,Satara,Contract,Post Graduate,28,20709.05,5.0,302840.01,2.8
+1019,Aditi Verma,IT,Female,Aurangabad,Full-Time,Graduate,44,65614.41,8.3,157368.59,2.1
+1020,Meera Shinde,Customer Service,Female,Delhi,Part-Time,Diploma,23,25429.68,8.6,355930.15,3.5
+1021,Aarav Sharma,Warehouse,Male,Pune,Contract,Post Graduate,42,47435.55,14.7,382958.94,3.4
+1022,Vivaan Deshmukh,Finance,Male,Nashik,Full-Time,Graduate,41,31515.19,1.1,157206.27,4.5
+1023,Aditya Jadhav,HR,Male,Satara,Part-Time,Diploma,22,78016.16,4.6,219978.0,2.9
+1024,Arjun Verma,Operations,Male,Aurangabad,Contract,Post Graduate,44,49849.8,2.9,290447.36,4.4
+1025,Rahul Shinde,Sales,Male,Delhi,Full-Time,Graduate,32,55739.46,4.0,273452.54,4.9
+1026,Rohan Sharma,Marketing,Male,Pune,Part-Time,Diploma,50,64599.58,7.3,225328.14,2.3
+1027,Karan Deshmukh,IT,Male,Nashik,Contract,Post Graduate,26,27335.21,5.6,183935.83,4.4
+1028,Vikram Jadhav,Customer Service,Male,Satara,Full-Time,Graduate,22,58495.96,5.9,94993.2,3.8
+1029,Siddharth Verma,Warehouse,Male,Aurangabad,Part-Time,Diploma,48,54169.35,12.7,74068.38,3.4
+1030,Akash Shinde,Finance,Male,Delhi,Contract,Post Graduate,41,31605.1,14.0,481343.67,3.3
+1031,Neha Sharma,HR,Male,Pune,Full-Time,Graduate,21,81171.19,1.1,431214.41,4.4
+1032,Priya Deshmukh,Operations,Female,Unknown,Part-Time,Diploma,32,58123.99,3.1,209707.34,3.9
+1033,Ananya Jadhav,Sales,Female,Satara,Contract,Post Graduate,46,64550.59,10.1,480560.4,4.4
+1034,Sneha Verma,Marketing,Female,Aurangabad,Full-Time,Graduate,42,76991.35,5.4,354546.46,4.7
+1035,Pooja Shinde,IT,Female,Delhi,Part-Time,Diploma,49,59831.72,3.8,267134.43,3.9
+1036,Isha Sharma,Customer Service,Female,Pune,Contract,Post Graduate,32,37807.46,4.4,271861.55,4.9
+1037,Kavya Deshmukh,Warehouse,Female,Nashik,Full-Time,Graduate,45,25068.12,4.8,87477.99,3.8
+1038,Riya Jadhav,Finance,Female,Satara,Part-Time,Diploma,37,48587.82,12.7,91266.87,3.9
+1039,Aditi Verma,HR,Female,Aurangabad,Contract,Post Graduate,47,32635.51,2.0,321098.42,3.7
+1040,Meera Shinde,Operations,Female,Delhi,Full-Time,Graduate,47,45906.17,10.6,299166.37,2.3
+1041,Aarav Sharma,Sales,Male,Pune,Part-Time,Diploma,30,77179.78,8.3,145727.55,4.2
+1042,Vivaan Deshmukh,Marketing,Male,Nashik,Contract,Post Graduate,48,39731.12,4.4,475787.54,3.6
+1043,Aditya Jadhav,IT,Male,Satara,Full-Time,Graduate,48,26179.89,6.3,401583.22,3.4
+1044,Arjun Verma,Customer Service,Male,Aurangabad,Part-Time,Diploma,36,41871.96,3.8,101059.07,4.7
+1045,Rahul Shinde,Warehouse,Male,Delhi,Contract,Post Graduate,35,78757.51,9.2,468918.1,2.9
+1046,Rohan Sharma,Finance,Male,Pune,Full-Time,Graduate,50,36232.86,1.2,488411.69,3.6
+1047,Karan Deshmukh,HR,Male,Nashik,Part-Time,Diploma,50,61395.24,0.1,498169.06,4.1
+1048,Vikram Jadhav,Operations,Male,Satara,Contract,Post Graduate,35,52049.32,9.4,75142.02,4.4
+1049,Siddharth Verma,Sales,Male,Aurangabad,Full-Time,Graduate,50,41622.11,2.9,381666.0,3.4
+1050,Akash Shinde,Marketing,Male,Delhi,Part-Time,Diploma,39,38420.34,1.1,295662.1,4.5
+1051,Neha Sharma,IT,Female,Pune,Contract,Post Graduate,32,29031.94,6.0,367624.17,4.3
+1052,Priya Deshmukh,Customer Service,Female,Nashik,Full-Time,Graduate,43,53783.99,0.8,485893.37,2.2
+1053,Ananya Jadhav,Warehouse,Female,Satara,Part-Time,Diploma,40,50483.61,13.3,359613.5,2.1
+1054,Sneha Verma,Finance,Female,Aurangabad,Contract,Post Graduate,45,64393.21,0.4,426633.74,3.9
+1055,Pooja Shinde,HR,Female,Delhi,Full-Time,Graduate,23,36050.63,8.7,440090.92,3.0
+1056,Isha Sharma,Operations,Female,Pune,Part-Time,Diploma,25,34356.41,6.6,427316.34,2.6
+1057,Kavya Deshmukh,Sales,Female,Nashik,Contract,Post Graduate,39,29275.5,10.1,241741.16,3.7
+1058,Riya Jadhav,Marketing,Female,Satara,Full-Time,Graduate,27,32657.2,4.9,150159.39,3.0
+1059,Aditi Verma,IT,Female,Aurangabad,Part-Time,Diploma,41,55392.83,2.3,228493.22,3.6
+1060,Meera Shinde,Customer Service,Female,Delhi,Contract,Post Graduate,29,45057.02,14.7,451353.61,3.4
+1061,Aarav Sharma,Warehouse,Male,Pune,Full-Time,Graduate,27,22347.78,12.6,115972.17,3.8
+1062,Vivaan Deshmukh,Finance,Male,Nashik,Part-Time,Diploma,38,35012.33,12.9,280996.78,3.2
+1063,Aditya Jadhav,HR,Male,Satara,Contract,Post Graduate,24,34540.7,3.8,154952.63,4.1
+1064,Arjun Verma,Operations,Male,Aurangabad,Full-Time,Graduate,45,64652.39,0.6,311587.44,2.5
+1065,Rahul Shinde,Sales,Male,Unknown,Part-Time,Diploma,48,65722.13,4.5,438412.33,4.1
+1066,Rohan Sharma,Marketing,Male,Pune,Contract,Post Graduate,34,27921.82,8.1,446161.99,3.2
+1067,Karan Deshmukh,IT,Male,Nashik,Full-Time,Graduate,38,84848.61,4.9,156508.34,4.6
+1068,Vikram Jadhav,Customer Service,Male,Satara,Part-Time,Diploma,46,35874.33,12.4,458462.17,3.5
+1069,Siddharth Verma,Warehouse,Male,Aurangabad,Contract,Post Graduate,29,83433.2,4.1,316349.93,4.9
+1070,Akash Shinde,Finance,Male,Delhi,Full-Time,Graduate,46,45539.48,14.5,207598.21,3.8
+1071,Neha Sharma,HR,Female,Pune,Part-Time,Diploma,41,20214.4,6.9,368681.54,2.7
+1072,Priya Deshmukh,Operations,Female,Nashik,Contract,Post Graduate,22,41119.77,12.6,266750.14,4.5
+1073,Ananya Jadhav,Sales,Female,Satara,Full-Time,Graduate,40,60501.54,2.9,220094.42,3.0
+1074,Sneha Verma,Marketing,Female,Aurangabad,Part-Time,Diploma,48,63607.27,6.2,367287.96,3.0
+1075,Pooja Shinde,IT,Female,Delhi,Contract,Post Graduate,35,53572.62,10.5,161925.87,2.1
+1076,Isha Sharma,Customer Service,Female,Pune,Full-Time,Graduate,48,48001.47,2.1,198613.64,3.6
+1077,Kavya Deshmukh,Warehouse,Female,Nashik,Part-Time,Diploma,27,55043.84,2.0,245503.33,3.6
+1078,Riya Jadhav,Finance,Female,Satara,Contract,Post Graduate,32,57710.68,14.5,164156.98,3.1
+1079,Aditi Verma,HR,Female,Aurangabad,Full-Time,Graduate,49,23417.17,10.7,232340.94,4.7
+1080,Meera Shinde,Operations,Female,Delhi,Part-Time,Diploma,28,42766.85,0.6,307162.86,2.4
+1081,Aarav Sharma,Sales,Male,Pune,Contract,Post Graduate,35,34224.72,6.0,383438.24,3.0
+1082,Vivaan Deshmukh,Marketing,Male,Nashik,Full-Time,Graduate,23,71810.36,6.5,395237.68,3.0
+1083,Aditya Jadhav,IT,Male,Satara,Part-Time,Diploma,34,49510.14,11.2,420255.66,2.3
+1084,Arjun Verma,Customer Service,Male,Aurangabad,Contract,Post Graduate,37,83889.35,3.8,384895.25,3.4
+1085,Rahul Shinde,Warehouse,Male,Delhi,Full-Time,Graduate,24,44721.24,2.8,356467.74,4.1
+1086,Rohan Sharma,Finance,Male,Pune,Part-Time,Diploma,38,72700.94,1.2,156877.91,3.5
+1087,Karan Deshmukh,HR,Male,Nashik,Contract,Post Graduate,28,71489.12,6.4,230100.3,2.5
+1088,Vikram Jadhav,Operations,Male,Satara,Full-Time,Graduate,24,28098.08,10.3,264971.7,3.1
+1089,Siddharth Verma,Sales,Male,Aurangabad,Part-Time,Diploma,22,52049.32,0.9,87301.09,2.0
+1090,Akash Shinde,Marketing,Male,Delhi,Contract,Post Graduate,50,52049.32,13.7,287766.55,4.6
+1091,Neha Sharma,IT,Female,Pune,Full-Time,Graduate,26,75510.04,6.6,246351.12,2.3
+1092,Priya Deshmukh,Customer Service,Female,Nashik,Part-Time,Diploma,42,39839.25,3.6,410949.16,3.8
+1093,Ananya Jadhav,Warehouse,Female,Satara,Contract,Post Graduate,30,32756.15,1.4,490055.3,5.0
+1094,Sneha Verma,Finance,Female,Aurangabad,Full-Time,Graduate,24,65647.02,2.7,300202.27,3.6
+1095,Pooja Shinde,HR,Female,Delhi,Part-Time,Diploma,42,72236.57,14.0,195208.87,4.8
+1096,Isha Sharma,Operations,Female,Pune,Contract,Post Graduate,49,41360.62,9.6,69530.35,2.7
+1097,Kavya Deshmukh,Sales,Female,Nashik,Full-Time,Graduate,38,24443.83,7.8,466089.5,4.3
+1098,Riya Jadhav,Marketing,Female,Satara,Part-Time,Diploma,46,81015.06,9.9,463602.07,3.6
+1099,Aditi Verma,IT,Female,Aurangabad,Contract,Post Graduate,32,44637.33,6.5,163845.58,4.2
+1100,Meera Shinde,Customer Service,Female,Delhi,Full-Time,Graduate,22,52689.34,11.0,362935.01,2.2
+1101,Aarav Sharma,Warehouse,Male,Pune,Part-Time,Diploma,30,74126.58,0.7,83945.55,2.4
+1102,Vivaan Deshmukh,Finance,Male,Nashik,Contract,Post Graduate,50,63271.24,8.5,124796.94,2.4
+1103,Aditya Jadhav,HR,Male,Unknown,Full-Time,Graduate,24,67259.48,2.4,147564.1,4.1
+1104,Arjun Verma,Operations,Male,Aurangabad,Part-Time,Diploma,34,32007.8,1.8,182522.28,4.5
+1105,Rahul Shinde,Sales,Male,Delhi,Contract,Post Graduate,36,54277.01,5.1,498124.12,4.2
+1106,Rohan Sharma,Marketing,Male,Pune,Full-Time,Graduate,35,64617.55,1.4,363616.28,2.1
+1107,Karan Deshmukh,IT,Male,Nashik,Part-Time,Diploma,28,33312.85,1.4,222890.82,4.6
+1108,Vikram Jadhav,Customer Service,Male,Satara,Contract,Post Graduate,34,29721.98,4.7,381695.32,3.1
+1109,Siddharth Verma,Warehouse,Male,Aurangabad,Full-Time,Graduate,43,83805.28,14.7,461864.45,3.2
+1110,Akash Shinde,Finance,Male,Delhi,Part-Time,Diploma,48,52614.6,2.6,481416.08,2.3
+1111,Neha Sharma,HR,Female,Pune,Contract,Post Graduate,45,35475.55,0.3,76038.75,4.2
+1112,Priya Deshmukh,Operations,Female,Nashik,Full-Time,Graduate,50,84749.0,11.5,227534.81,2.5
+1113,Ananya Jadhav,Sales,Female,Satara,Part-Time,Diploma,28,82683.1,12.1,98040.23,3.7
+1114,Sneha Verma,Marketing,Female,Aurangabad,Contract,Post Graduate,41,55405.66,5.2,201047.03,4.5
+1115,Pooja Shinde,IT,Female,Delhi,Full-Time,Graduate,36,77136.63,7.0,126355.96,2.3
+1116,Isha Sharma,Customer Service,Female,Pune,Part-Time,Diploma,33,30643.38,9.7,341081.76,3.6
+1117,Kavya Deshmukh,Warehouse,Female,Nashik,Contract,Post Graduate,38,36684.38,0.7,224720.77,2.7
+1118,Riya Jadhav,Finance,Female,Satara,Full-Time,Graduate,35,64923.97,14.2,153227.64,3.0
+1119,Aditi Verma,HR,Female,Aurangabad,Part-Time,Diploma,41,74726.3,13.3,169672.07,3.4
+1120,Meera Shinde,Operations,Female,Delhi,Contract,Post Graduate,44,75373.73,3.9,212155.29,3.1
+1121,Aarav Sharma,Sales,Male,Pune,Full-Time,Graduate,46,45102.04,0.2,166977.44,3.9
+1122,Vivaan Deshmukh,Marketing,Male,Nashik,Part-Time,Diploma,45,77480.6,14.0,253958.38,3.4
+1123,Aditya Jadhav,IT,Male,Satara,Contract,Post Graduate,48,75012.21,7.5,64542.18,3.8
+1124,Arjun Verma,Customer Service,Male,Aurangabad,Full-Time,Graduate,48,80687.54,8.1,175893.58,4.2
+1125,Rahul Shinde,Warehouse,Male,Delhi,Part-Time,Diploma,48,70617.82,10.3,235043.02,3.7
+1126,Rohan Sharma,Finance,Male,Pune,Contract,Post Graduate,33,62822.21,9.2,321251.85,3.8
+1127,Karan Deshmukh,HR,Male,Nashik,Full-Time,Graduate,29,56906.0,14.2,171930.94,3.7
+1128,Vikram Jadhav,Operations,Male,Satara,Part-Time,Diploma,49,42942.95,14.2,109933.31,3.1
+1129,Siddharth Verma,Sales,Male,Aurangabad,Contract,Post Graduate,35,52049.32,13.0,84290.17,3.0
+1130,Akash Shinde,Marketing,Male,Delhi,Full-Time,Graduate,33,83235.48,9.5,473239.32,4.7
+1131,Neha Sharma,IT,Female,Pune,Part-Time,Diploma,21,37022.71,12.0,237487.58,3.8
+1132,Priya Deshmukh,Customer Service,Female,Nashik,Contract,Post Graduate,45,38459.38,10.2,311523.18,2.7
+1133,Ananya Jadhav,Warehouse,Female,Satara,Full-Time,Graduate,27,50536.12,8.6,463629.45,3.5
+1134,Sneha Verma,Finance,Female,Aurangabad,Part-Time,Diploma,29,48044.42,1.9,87236.79,3.0
+1135,Pooja Shinde,HR,Female,Delhi,Contract,Post Graduate,44,84628.65,12.2,444497.67,4.8
+1136,Isha Sharma,Operations,Female,Pune,Full-Time,Graduate,21,29786.99,12.3,298214.54,2.0
+1137,Kavya Deshmukh,Sales,Female,Nashik,Part-Time,Diploma,32,19211.05,9.4,124175.42,2.7
+1138,Riya Jadhav,Marketing,Female,Satara,Contract,Post Graduate,28,51090.88,12.3,235064.8,3.1
+1139,Aditi Verma,IT,Female,Aurangabad,Full-Time,Graduate,44,29981.12,9.8,399921.03,3.5
+1140,Meera Shinde,Customer Service,Female,Delhi,Part-Time,Diploma,31,42553.41,3.1,266166.54,4.6
+1141,Aarav Sharma,Warehouse,Male,Pune,Contract,Post Graduate,39,67859.43,4.1,493378.72,2.3
+1142,Vivaan Deshmukh,Finance,Male,Nashik,Full-Time,Graduate,37,66302.97,3.2,219532.54,4.4
+1143,Aditya Jadhav,HR,Male,Satara,Part-Time,Diploma,28,38640.07,5.7,387310.23,2.2
+1144,Arjun Verma,Operations,Male,Aurangabad,Contract,Post Graduate,23,52049.32,0.6,226845.25,4.5
+1145,Rahul Shinde,Sales,Male,Delhi,Full-Time,Graduate,23,52090.54,9.3,423123.9,2.2
+1146,Rohan Sharma,Marketing,Male,Pune,Part-Time,Diploma,21,60634.29,5.0,306086.66,2.1
+1147,Karan Deshmukh,IT,Male,Nashik,Contract,Post Graduate,47,34780.94,9.8,78580.32,4.1
+1148,Vikram Jadhav,Customer Service,Male,Satara,Full-Time,Graduate,25,57521.35,5.8,66569.84,5.0
+1149,Siddharth Verma,Warehouse,Male,Aurangabad,Part-Time,Diploma,30,83585.82,10.2,110233.45,4.7
+1150,Akash Shinde,Finance,Male,Delhi,Contract,Post Graduate,27,50611.72,5.1,56152.38,3.7
